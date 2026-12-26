@@ -113,8 +113,9 @@ section[id]{scroll-margin-top:0}
 .step>*{margin:0;max-width:none}
 .step>div{padding:clamp(64px,8vw,110px) max(5vw,20px)}
 .step img{width:100%;height:420px;object-fit:cover;object-position:50% 60%;display:block}
-.blank{font-family:var(--m);font-weight:700;font-size:clamp(25px,3.2vw,38px);line-height:2.1}
-.blank u{display:inline-block;text-decoration:none;border-bottom:2px solid currentColor;width:2.2em;height:1em}
+.step>div{display:flex;flex-direction:column;justify-content:center}
+.step h2{font-size:clamp(25px,3.5vw,46px);line-height:1.6;margin-bottom:28px}
+.msg{font:700 clamp(20px,2.4vw,31px)/1.9 var(--m);color:var(--g)}
 @media(min-width:860px){.step{grid-template-columns:3fr 2fr}.step figure{position:relative}.step img{height:100%;position:absolute;inset:0}.step>div{padding-left:max(5vw,calc((100vw - 1120px)/2))}}
 footer{color:#fff6e2;background:linear-gradient(rgba(26,12,7,.35),rgba(26,12,7,.9) 65%,#1a0c07),url(img/hall.jpg) 50% 20%/cover;padding-top:clamp(180px,26vw,340px)}
 footer h2{font-size:clamp(23px,6.2vw,66px)}
@@ -240,10 +241,8 @@ footer .lead{margin-bottom:14px}
 </section>
 
 <section class="wine step">
-<div><p class="k">最初の一歩</p>
-<h2>あなたなら、何を始めますか</h2>
-<p class="blank">私は、<u></u>月<u></u>日に、<br><u style="width:5em"></u>さんと、<br><u style="width:6em"></u>を始めます。</p>
-<p class="note">休息が必要なら、休むために時間を使うことも、大切な意思決定です。</p></div>
+<div><h2>来年も2026年以上に楽しく<br>素晴らしい1年が始まります。</h2>
+<p class="msg">移り変わりゆくこの変化を楽しみ、<br>自分たちらしく変化の時代を<br>乗りこなしていきましょう。</p></div>
 <figure><img src="img/tall.jpg" alt="金の装飾が付いた書架"></figure>
 </section>
 
